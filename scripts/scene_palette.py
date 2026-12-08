@@ -213,6 +213,8 @@ COLOR_NAMES: dict[str, str] = {
     "中性白": "#FFF4E8", "neutral white": "#FFF4E8",
     "琥珀": "#FFB000", "amber": "#FFB000",
     "金": "#FFC044", "金色": "#FFC044", "gold": "#FFC044",
+    # 大地色系：R>G>B 且 hue 10-45°，否则上灯就变粉/紫（客户实测 (100,12,43) 显示为粉）
+    "棕": "#6B3A1F",     "棕色": "#6B3A1F",     "brown": "#6B3A1F",     "咖啡": "#4A2C17",     "咖啡色": "#4A2C17",     "coffee": "#4A2C17",     "巧克力": "#3C2415",     "chocolate": "#3C2415",     "木色": "#8B5A2B",     "wood": "#8B5A2B",     "焦糖": "#C68B59",     "caramel": "#C68B59",     "土黄": "#A97438",     "ochre": "#A97438",     "卡其": "#C3B091",     "khaki": "#C3B091",     "米色": "#E8DCC8",     "beige": "#E8DCC8",
 }
 
 
